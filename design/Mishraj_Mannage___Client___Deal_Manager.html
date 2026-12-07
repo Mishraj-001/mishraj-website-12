@@ -1,0 +1,1442 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mishraj Mannage — Client &amp; Accepted Deal Manager</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0e85c88e14d333e5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#0F766E',
+        'success': '#006A63',
+        'on-success': '#FFFFFF',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCF',
+        'light-on-tertiary-container': '#5C1900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col">
+    <!-- Top App Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 py-4">
+          <!-- Brand + Local Storage Status -->
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_balance_wallet</span>
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="font-headline text-headline-md text-light-on-surface">Mishraj Mannage</span>
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">lock</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">Local Browser Storage</span>
+                </span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Accepted client deals, payments &amp; deliverables — zero external APIs</p>
+            </div>
+          </div>
+
+          <!-- Global Primary Action -->
+          <div class="flex items-center gap-2 sm:gap-3">
+            <label class="inline-flex items-center gap-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest px-2.5 py-2 text-light-on-surface">
+              <span class="sr-only">Display currency</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">currency_rupee</span>
+              <select id="currency-select" aria-label="Currency mode" class="border-0 bg-transparent p-0 pr-6 font-label text-label-md text-light-on-surface focus:ring-0 focus:outline-none cursor-pointer">
+                <option value="INR">INR (₹)</option>
+                <option value="USD">USD ($)</option>
+                <option value="EUR">EUR (€)</option>
+                <option value="GBP">GBP (£)</option>
+                <option value="AED">AED</option>
+              </select>
+            </label>
+
+            <button id="btn-quick-export" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">ios_share</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Export</span>
+            </button>
+
+            <button id="btn-open-new-deal" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Log Accepted Deal</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <nav aria-label="Primary sections" class="flex items-center gap-6 -mb-px overflow-x-auto">
+          <button type="button" data-tab="overview" class="tab-btn py-3 border-b-2 border-light-primary text-light-primary font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            Overview &amp; Revenue
+          </button>
+          <button type="button" data-tab="deals" class="tab-btn py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg whitespace-nowrap transition-colors duration-state-change flex items-center gap-2">
+            <span>Clients &amp; Deals</span>
+            <span id="nav-deals-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-6 h-5 px-1.5 rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-md tabular-nums">6</span>
+          </button>
+          <button type="button" data-tab="export" class="tab-btn py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            Export &amp; Backup
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 flex flex-col gap-8">
+
+      <!-- TAB 1: OVERVIEW & REVENUE -->
+      <div id="panel-overview" class="flex flex-col gap-8">
+        <!-- Page Title Row -->
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Accepted Deals &amp; Revenue</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1 text-pretty">Track every client who accepted your offer across websites, products, and services.</p>
+          </div>
+          <div class="flex items-center gap-2 text-body-sm text-light-on-surface-variant font-body">
+            <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">check_circle</span>
+            <span id="storage-sync-label">Stored in browser localStorage</span>
+          </div>
+        </div>
+
+        <!-- 4 KPI Cards -->
+        <section aria-label="Key financial metrics" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between h-full">
+            <header class="flex items-center justify-between gap-2 mb-3">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Total Deal Value</h2>
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">payments</span>
+            </header>
+            <div>
+              <p id="kpi-total-value" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">$0</p>
+              <p id="kpi-total-sub" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">Across 0 accepted deals</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between h-full">
+            <header class="flex items-center justify-between gap-2 mb-3">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Collected Revenue</h2>
+              <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">savings</span>
+            </header>
+            <div>
+              <p id="kpi-collected" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-secondary tabular-nums">$0</p>
+              <p id="kpi-collected-pct" data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary mt-1 tabular-nums">0% of total value</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between h-full">
+            <header class="flex items-center justify-between gap-2 mb-3">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Pending Balance</h2>
+              <span class="material-symbols-outlined text-title-lg text-light-tertiary" aria-hidden="true">schedule</span>
+            </header>
+            <div>
+              <p id="kpi-pending" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">$0</p>
+              <p id="kpi-pending-sub" data-design-text-token="body-sm" class="font-body text-body-sm text-light-tertiary mt-1">0 deals with balance due</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between h-full">
+            <header class="flex items-center justify-between gap-2 mb-3">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Deliverables Done</h2>
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">task_alt</span>
+            </header>
+            <div>
+              <p id="kpi-deliverables" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">0 / 0</p>
+              <p id="kpi-deliverables-sub" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">Milestones completed</p>
+            </div>
+          </article>
+        </section>
+
+        <!-- 2-Column Analytics Row: Revenue Graph + Category Breakdown -->
+        <section aria-label="Revenue analytics" class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+          <!-- Monthly Revenue Chart (2 cols) -->
+          <article class="lg:col-span-2 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between">
+            <header class="flex flex-wrap items-center justify-between gap-3 mb-6">
+              <div>
+                <h2 class="font-headline text-headline-md text-light-on-surface">Monthly Revenue</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5">Comparing collected payments against remaining accepted deal balances</p>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="flex items-center gap-1.5">
+                  <span class="w-3 h-3 rounded-sm bg-light-secondary inline-block"></span>
+                  <span class="font-label text-label-md text-light-on-surface-variant">Collected</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <span class="w-3 h-3 rounded-sm bg-light-primary-container/30 inline-block"></span>
+                  <span class="font-label text-label-md text-light-on-surface-variant">Remaining</span>
+                </div>
+              </div>
+            </header>
+
+            <!-- Dynamic SVG Chart Container -->
+            <div id="revenue-chart-container" class="w-full overflow-x-auto">
+              <!-- Populated by JS -->
+            </div>
+          </article>
+
+          <!-- Category Breakdown (1 col) -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between">
+            <header class="mb-5">
+              <h2 class="font-headline text-headline-md text-light-on-surface">By Offering Type</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5">Websites, products, services &amp; retainers</p>
+            </header>
+            <div id="category-breakdown-list" class="flex flex-col gap-4 flex-1 justify-center">
+              <!-- Populated by JS -->
+            </div>
+          </article>
+        </section>
+
+        <!-- Quick Ledger Preview on Overview -->
+        <section aria-label="Active client deals" class="flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface">Recent Accepted Deals</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Click any client row to record payments, check off deliverables, or edit terms.</p>
+            </div>
+            <button type="button" id="btn-view-all-deals" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded px-2 py-1">
+              <span>Filter &amp; search all deals</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+          <div id="overview-deals-container">
+            <!-- Populated by JS -->
+          </div>
+        </section>
+      </div>
+
+      <!-- TAB 2: CLIENTS & DEALS FULL LEDGER -->
+      <div id="panel-deals" class="hidden flex-col gap-6">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface">Clients &amp; Accepted Deals</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Search, filter by offering or payment status, and inspect full deal terms.</p>
+          </div>
+        </div>
+
+        <!-- Filter & Search Toolbar -->
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <!-- Search Input -->
+          <div class="w-full lg:w-80">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1 w-full">
+              <span class="sr-only">Search clients and deals</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+                <input id="search-deals-input" type="search" placeholder="Search client, deal title, or notes..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-3.5 py-2 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              </div>
+            </label>
+          </div>
+
+          <!-- Filter Chips & Status Select -->
+          <div class="flex flex-wrap items-center gap-3">
+            <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter by category">
+              <button type="button" data-cat="All" class="cat-filter-btn px-3 py-1.5 rounded-full font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change">All</button>
+              <button type="button" data-cat="Website" class="cat-filter-btn px-3 py-1.5 rounded-full font-label text-label-md bg-light-surface-container text-light-on-surface-variant hover:bg-light-surface-container-high transition-colors duration-state-change">Website</button>
+              <button type="button" data-cat="Product" class="cat-filter-btn px-3 py-1.5 rounded-full font-label text-label-md bg-light-surface-container text-light-on-surface-variant hover:bg-light-surface-container-high transition-colors duration-state-change">Product</button>
+              <button type="button" data-cat="Service" class="cat-filter-btn px-3 py-1.5 rounded-full font-label text-label-md bg-light-surface-container text-light-on-surface-variant hover:bg-light-surface-container-high transition-colors duration-state-change">Service</button>
+              <button type="button" data-cat="Retainer" class="cat-filter-btn px-3 py-1.5 rounded-full font-label text-label-md bg-light-surface-container text-light-on-surface-variant hover:bg-light-surface-container-high transition-colors duration-state-change">Retainer</button>
+            </div>
+
+            <select id="status-filter-select" aria-label="Filter by status" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              <option value="All">All statuses</option>
+              <option value="In Progress">In Progress</option>
+              <option value="Balance Due">Balance Due</option>
+              <option value="Paid &amp; Delivered">Paid &amp; Delivered</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Full Deals List Container -->
+        <div id="full-deals-container">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- TAB 3: EXPORT & BACKUP -->
+      <div id="panel-export" class="hidden flex-col gap-6">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface">Export &amp; Local Backup</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-1">Your data never leaves your browser. Copy formatted CSV, JSON, or a printable executive summary anytime.</p>
+        </div>
+
+        <!-- 3 Export Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">CSV Spreadsheet</h2>
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">table_view</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mb-3">Excel, Numbers &amp; Google Sheets</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Clean tabular export with client name, contact, offering type, total, paid, balance, status, and due date.</p>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2">
+              <button type="button" data-export-format="csv" class="btn-preview-export font-label text-label-md text-light-primary hover:underline">Preview CSV</button>
+              <button type="button" data-copy-format="csv" class="btn-copy-export px-3.5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Copy CSV</span>
+              </button>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">JSON Full Backup</h2>
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">data_object</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mb-3">Complete portable archive</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Preserves every deliverable checklist item, payment note, and deal term for moving to another device.</p>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2">
+              <button type="button" data-export-format="json" class="btn-preview-export font-label text-label-md text-light-primary hover:underline">Preview JSON</button>
+              <button type="button" data-copy-format="json" class="btn-copy-export px-3.5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Copy JSON</span>
+              </button>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 h-full">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Printable Summary</h2>
+                <span class="material-symbols-outlined text-title-lg text-light-tertiary" aria-hidden="true">description</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mb-3">PDF-ready &amp; Markdown report</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Formatted revenue summary, pending balances, and client deal breakdown ready to paste or save as PDF.</p>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2">
+              <button type="button" data-export-format="summary" class="btn-preview-export font-label text-label-md text-light-primary hover:underline">Preview Report</button>
+              <button type="button" data-copy-format="summary" class="btn-copy-export px-3.5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Copy Summary</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+
+        <!-- Live Export Preview + JSON Restore -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <h2 id="export-preview-title" class="font-title text-title-lg text-light-on-surface">Live Export Preview (CSV)</h2>
+              <span id="copy-feedback-badge" class="hidden px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Copied to clipboard</span>
+            </div>
+            <textarea id="export-preview-output" readonly rows="10" aria-label="Export output preview" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low p-3 font-mono text-mono-sm text-light-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"></textarea>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-3">
+            <div>
+              <h2 class="font-title text-title-lg text-light-on-surface">Restore from JSON Backup</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Paste a previously exported DealLedger JSON backup below to restore your clients and deals on this device.</p>
+              <textarea id="import-json-input" rows="7" placeholder="Paste JSON array of deals here..." aria-label="Paste JSON backup" class="w-full mt-3 rounded border border-light-outline-variant bg-light-surface-container-lowest p-3 font-mono text-mono-sm text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"></textarea>
+            </div>
+            <div class="flex items-center justify-between gap-3">
+              <span id="import-status-msg" class="font-body text-body-sm text-light-on-surface-variant"></span>
+              <button id="btn-restore-json" type="button" class="px-4 py-2 rounded bg-light-secondary text-light-on-secondary font-label text-label-md hover:opacity-90 transition-opacity duration-state-change">
+                Restore Backup
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- ADD / EDIT DEAL MODAL -->
+  <div id="deal-modal-backdrop" class="hidden fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-4 overflow-y-auto" role="dialog" aria-modal="true" aria-labelledby="deal-modal-title">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md w-full max-w-xl p-6 my-8">
+      <div class="flex items-center justify-between gap-3 pb-4 border-b border-light-outline-variant">
+        <h2 id="deal-modal-title" class="font-headline text-headline-md text-light-on-surface">Log Accepted Deal</h2>
+        <button id="btn-close-deal-modal" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close modal" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <form id="deal-form" class="mt-5 flex flex-col gap-4">
+        <input type="hidden" id="form-deal-id">
+
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="font-label text-label-md text-light-on-surface">Client</span>
+          <div class="inline-flex rounded bg-light-surface-container p-0.5 border border-light-outline-variant" role="tablist" aria-label="Client mode">
+            <button type="button" id="dash-mode-existing" class="px-3 py-1 rounded font-label text-label-md bg-light-primary text-light-on-primary">Existing Client</button>
+            <button type="button" id="dash-mode-new" class="px-3 py-1 rounded font-label text-label-md text-light-on-surface-variant">New Client</button>
+          </div>
+        </div>
+
+        <div id="dash-existing-client-wrap" class="flex flex-col gap-1.5">
+          <select id="dash-existing-client-select" aria-label="Select existing client" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"></select>
+        </div>
+
+        <div id="dash-new-client-wrap" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Client Name *</span>
+            <input id="form-client" type="text" placeholder="e.g., Harborview Bakery" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Contact (Email or Phone)</span>
+            <input id="form-contact" type="text" placeholder="maya@harborview.co" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          </label>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <label class="sm:col-span-2 flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Deal / Project Title *</span>
+            <input id="form-title" type="text" required placeholder="e.g., Custom Shopify Storefront" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Category</span>
+            <select id="form-category" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              <option value="Website">Website</option>
+              <option value="Product">Product</option>
+              <option value="Service">Service</option>
+              <option value="Retainer">Retainer</option>
+              <option value="Other">Other</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Deal Total (<span class="currency-symbol">₹</span>) *</span>
+            <input id="form-total" type="number" min="0" step="0.01" required placeholder="85000" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Paid So Far (<span class="currency-symbol">₹</span>)</span>
+            <input id="form-paid" type="number" min="0" step="0.01" placeholder="42500" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Due Date</span>
+            <input id="form-due" type="date" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          </label>
+        </div>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface">Deliverables (one per line)</span>
+          <textarea id="form-deliverables" rows="3" placeholder="Wireframes approved
+Storefront build &amp; checkout
+Launch &amp; handoff" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"></textarea>
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-on-surface">Deal Terms &amp; Notes</span>
+          <textarea id="form-notes" rows="2" placeholder="50% deposit paid on acceptance; final 50% due at launch." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"></textarea>
+        </label>
+
+        <div class="pt-4 border-t border-light-outline-variant flex items-center justify-end gap-3">
+          <button id="btn-cancel-deal-modal" type="button" class="px-4 py-2.5 rounded border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">Cancel</button>
+          <button type="submit" class="px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">Save Accepted Deal</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- DEAL DETAIL SLIDE-OVER DRAWER -->
+  <div id="drawer-backdrop" class="hidden fixed inset-0 z-50 bg-light-on-surface/40 flex justify-end" role="dialog" aria-modal="true" aria-labelledby="drawer-deal-title">
+    <aside class="bg-light-surface-container-lowest border-l border-light-outline-variant w-full max-w-md min-h-screen overflow-y-auto p-6 flex flex-col justify-between gap-6">
+      <div class="flex flex-col gap-6">
+        <!-- Drawer Header -->
+        <div class="flex items-start justify-between gap-3 pb-4 border-b border-light-outline-variant">
+          <div>
+            <span id="drawer-category-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface-variant font-label text-label-md mb-2">Website</span>
+            <h2 id="drawer-deal-title" class="font-headline text-headline-md text-light-on-surface">Deal Title</h2>
+            <p id="drawer-client-info" class="font-body text-body-md text-light-on-surface-variant mt-0.5">Client Name • contact</p>
+          </div>
+          <button id="btn-close-drawer" type="button" aria-label="Close details" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Payment Summary & Quick Record -->
+        <section class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-4 flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface-variant">Payment Progress</span>
+            <span id="drawer-payment-ratio" class="font-mono text-mono-md text-light-on-surface tabular-nums">$0 / $0</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-light-surface-container-highest overflow-hidden">
+            <div id="drawer-payment-bar" class="h-full bg-light-secondary rounded-full" style="width: 0%"></div>
+          </div>
+          <div class="flex items-center gap-2 pt-1">
+            <input id="drawer-add-payment-input" type="number" min="1" step="0.01" placeholder="Add payment (₹)" class="flex-1 rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-mono text-mono-sm text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <button id="btn-record-payment" type="button" class="px-3.5 py-1.5 rounded bg-light-secondary text-light-on-secondary font-label text-label-md hover:opacity-90">Record Payment</button>
+          </div>
+        </section>
+
+        <!-- Deliverables Checklist -->
+        <section class="flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <h3 class="font-title text-title-md text-light-on-surface">Deliverables</h3>
+            <span id="drawer-deliverables-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">0/0</span>
+          </div>
+          <div id="drawer-deliverables-list" class="flex flex-col gap-2">
+            <!-- Checkboxes rendered by JS -->
+          </div>
+        </section>
+
+        <!-- Terms & Notes -->
+        <section class="flex flex-col gap-2">
+          <h3 class="font-title text-title-md text-light-on-surface">Deal Terms &amp; Notes</h3>
+          <p id="drawer-notes" class="font-body text-body-md text-light-on-surface-variant bg-light-surface-container-low rounded p-3 border border-light-outline-variant"></p>
+        </section>
+      </div>
+
+      <!-- Drawer Footer Actions -->
+      <footer class="pt-4 border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-2">
+        <button id="btn-delete-deal" type="button" class="px-3 py-2 rounded text-light-error hover:bg-light-error-container font-label text-label-md transition-colors duration-state-change">Delete Deal</button>
+        <div class="flex items-center gap-2">
+          <a id="btn-drawer-receipt" href="../invoice-generator/InvoiceGenerator.html" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+            <span>Receipt</span>
+          </a>
+          <button id="btn-edit-deal" type="button" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">Edit Deal</button>
+        </div>
+      </footer>
+    </aside>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'dealledger_accepted_deals_inr_v1';
+      const CURRENCY_KEY = 'dealledger_currency_v1';
+
+      const CURRENCIES = {
+        INR: { symbol: '₹', locale: 'en-IN', rate: 1 },
+        USD: { symbol: '$', locale: 'en-US', rate: 1 / 84.5 },
+        EUR: { symbol: '€', locale: 'de-DE', rate: 1 / 91.2 },
+        GBP: { symbol: '£', locale: 'en-GB', rate: 1 / 107.0 },
+        AED: { symbol: 'AED ', locale: 'en-AE', rate: 1 / 23.0 }
+      };
+
+      const SEED_DEALS = [
+        {
+          id: 'DL-1042',
+          client: 'Northwind Roasters',
+          contact: 'claire@northwindroasters.com',
+          title: 'Custom E-Commerce Website',
+          category: 'Website',
+          total: 85000,
+          paid: 63750,
+          acceptedDate: '2026-09-14',
+          dueDate: '2026-12-18',
+          notes: '50% upfront, 25% on staging approval, 25% on launch day.',
+          deliverables: [
+            { text: 'Brand & homepage wireframe', done: true },
+            { text: 'Product catalog & cart checkout', done: true },
+            { text: 'Mobile QA & speed audit', done: true },
+            { text: 'Domain cutover & handoff', done: false }
+          ]
+        },
+        {
+          id: 'DL-1045',
+          client: 'Alder & Co. Architecture',
+          contact: '+91 98201 44321',
+          title: 'Portfolio Site + CMS Training',
+          category: 'Website',
+          total: 48000,
+          paid: 48000,
+          acceptedDate: '2026-10-03',
+          dueDate: '2026-11-28',
+          notes: 'Paid in full via NEFT. Includes 2 hours of team CMS walkthrough.',
+          deliverables: [
+            { text: 'Case study template design', done: true },
+            { text: 'Project gallery migration', done: true },
+            { text: 'Team training session', done: true }
+          ]
+        },
+        {
+          id: 'DL-1049',
+          client: 'Kestrel Hardware',
+          contact: 'ops@kestrelgear.io',
+          title: '250x Custom Brass Desk Stands',
+          category: 'Product',
+          total: 145000,
+          paid: 72500,
+          acceptedDate: '2026-10-22',
+          dueDate: '2026-12-22',
+          notes: '50% deposit cleared. Balance due upon freight tracking number.',
+          deliverables: [
+            { text: 'Prototype sample sign-off', done: true },
+            { text: 'Batch machining & finish', done: true },
+            { text: 'Quality inspection & boxing', done: false },
+            { text: 'Freight dispatch', done: false }
+          ]
+        },
+        {
+          id: 'DL-1051',
+          client: 'Bramble Wellness',
+          contact: 'hello@bramblewell.com',
+          title: 'Monthly Growth & SEO Retainer',
+          category: 'Retainer',
+          total: 35000,
+          paid: 35000,
+          acceptedDate: '2026-11-01',
+          dueDate: '2026-12-01',
+          notes: 'Auto-renews on the 1st. Q4 landing page optimization.',
+          deliverables: [
+            { text: 'November keyword audit', done: true },
+            { text: '4 blog landing pages', done: true },
+            { text: 'Monthly conversion report', done: true }
+          ]
+        },
+        {
+          id: 'DL-1054',
+          client: 'Solstice Ceramic Studio',
+          contact: 'mira@solsticeclay.com',
+          title: 'Packaging Design & Print Kit',
+          category: 'Product',
+          total: 52000,
+          paid: 26000,
+          acceptedDate: '2026-11-12',
+          dueDate: '2026-12-29',
+          notes: 'Print-ready dielines for 3 box sizes + care cards.',
+          deliverables: [
+            { text: 'Box dieline concepts', done: true },
+            { text: 'Typography & foil stamp spec', done: false },
+            { text: 'Press-ready PDF files', done: false }
+          ]
+        },
+        {
+          id: 'DL-1058',
+          client: 'Vantage Legal Advisory',
+          contact: 'd.patel@vantagelegal.org',
+          title: 'Workflow Automation Setup',
+          category: 'Service',
+          total: 64000,
+          paid: 32000,
+          acceptedDate: '2026-12-02',
+          dueDate: '2027-01-10',
+          notes: 'Client intake form automation and document generation.',
+          deliverables: [
+            { text: 'Intake workflow mapping', done: true },
+            { text: 'Template automation build', done: false },
+            { text: 'Staff onboarding guide', done: false }
+          ]
+        }
+      ];
+
+      function safeReadStorage() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (!raw) return null;
+          const parsed = JSON.parse(raw);
+          return Array.isArray(parsed) ? parsed : null;
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function safeWriteStorage(data) {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+          return true;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      function safeReadCurrency() {
+        try {
+          const c = window.localStorage.getItem(CURRENCY_KEY);
+          return c && CURRENCIES[c] ? c : 'INR';
+        } catch (e) {
+          return 'INR';
+        }
+      }
+
+      function safeWriteCurrency(code) {
+        try {
+          window.localStorage.setItem(CURRENCY_KEY, code);
+        } catch (e) {}
+      }
+
+      let deals = safeReadStorage() || SEED_DEALS.slice();
+      safeWriteStorage(deals);
+
+      let activeCurrency = safeReadCurrency();
+      let activeTab = 'overview';
+      let activeCategory = 'All';
+      let activeStatus = 'All';
+      let searchQuery = '';
+      let selectedDealId = null;
+      let currentExportFormat = 'csv';
+
+      const fromBaseInr = (inrVal) => {
+        const cfg = CURRENCIES[activeCurrency] || CURRENCIES.INR;
+        return (Number(inrVal) || 0) * cfg.rate;
+      };
+
+      const toBaseInr = (displayVal) => {
+        const cfg = CURRENCIES[activeCurrency] || CURRENCIES.INR;
+        return (Number(displayVal) || 0) / cfg.rate;
+      };
+
+      const fmtCurrency = (inrVal) => {
+        const cfg = CURRENCIES[activeCurrency] || CURRENCIES.INR;
+        const converted = fromBaseInr(inrVal);
+        const maxDec = activeCurrency === 'INR' ? 0 : 2;
+        return cfg.symbol + converted.toLocaleString(cfg.locale, { minimumFractionDigits: 0, maximumFractionDigits: maxDec });
+      };
+
+      function syncCurrencyUI() {
+        const cfg = CURRENCIES[activeCurrency] || CURRENCIES.INR;
+        const sel = document.getElementById('currency-select');
+        if (sel) sel.value = activeCurrency;
+        document.querySelectorAll('.currency-symbol').forEach(el => {
+          el.textContent = cfg.symbol.trim();
+        });
+        const payInput = document.getElementById('drawer-add-payment-input');
+        if (payInput) payInput.placeholder = `Add payment (${cfg.symbol.trim()})`;
+      }
+
+      function computeDealStatus(d) {
+        const balance = Math.max(0, (Number(d.total) || 0) - (Number(d.paid) || 0));
+        const allDone = d.deliverables && d.deliverables.length > 0 && d.deliverables.every(x => x.done);
+        if (balance === 0 && allDone) return 'Paid & Delivered';
+        if (balance > 0 && allDone) return 'Balance Due';
+        if (balance > 0 && (Number(d.paid) || 0) === 0) return 'Balance Due';
+        return 'In Progress';
+      }
+
+      function statusBadgeHtml(status) {
+        if (status === 'Paid & Delivered') {
+          return '<span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md whitespace-nowrap">Paid &amp; Delivered</span>';
+        }
+        if (status === 'Balance Due') {
+          return '<span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md whitespace-nowrap">Balance Due</span>';
+        }
+        return '<span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-surface-container-high text-light-on-surface-variant font-label text-label-md whitespace-nowrap">In Progress</span>';
+      }
+
+      function renderKPIs() {
+        const totalValue = deals.reduce((s, d) => s + (Number(d.total) || 0), 0);
+        const collected = deals.reduce((s, d) => s + (Number(d.paid) || 0), 0);
+        const pending = Math.max(0, totalValue - collected);
+        const pendingCount = deals.filter(d => (Number(d.total) - Number(d.paid)) > 0).length;
+        const pct = totalValue > 0 ? Math.round((collected / totalValue) * 100) : 0;
+
+        let delivDone = 0;
+        let delivTotal = 0;
+        deals.forEach(d => {
+          if (Array.isArray(d.deliverables)) {
+            delivTotal += d.deliverables.length;
+            delivDone += d.deliverables.filter(x => x.done).length;
+          }
+        });
+
+        document.getElementById('kpi-total-value').textContent = fmtCurrency(totalValue);
+        document.getElementById('kpi-total-sub').textContent = `Across ${deals.length} accepted deal${deals.length === 1 ? '' : 's'}`;
+        document.getElementById('kpi-collected').textContent = fmtCurrency(collected);
+        document.getElementById('kpi-collected-pct').textContent = `${pct}% collected`;
+        document.getElementById('kpi-pending').textContent = fmtCurrency(pending);
+        document.getElementById('kpi-pending-sub').textContent = `${pendingCount} deal${pendingCount === 1 ? '' : 's'} with balance due`;
+        document.getElementById('kpi-deliverables').textContent = `${delivDone} / ${delivTotal}`;
+        document.getElementById('nav-deals-count').textContent = String(deals.length);
+      }
+
+      function renderRevenueChart() {
+        const container = document.getElementById('revenue-chart-container');
+        const monthMap = {};
+        deals.forEach(d => {
+          const dt = (d.acceptedDate || '2026-12').slice(0, 7);
+          if (!monthMap[dt]) monthMap[dt] = { paid: 0, remaining: 0 };
+          const paid = Number(d.paid) || 0;
+          const rem = Math.max(0, (Number(d.total) || 0) - paid);
+          monthMap[dt].paid += paid;
+          monthMap[dt].remaining += rem;
+        });
+
+        const keys = Object.keys(monthMap).sort();
+        if (keys.length === 0) {
+          container.innerHTML = '<p class="font-body text-body-md text-light-on-surface-variant py-8 text-center">Log your first accepted deal to see monthly revenue trends.</p>';
+          return;
+        }
+
+        const maxVal = Math.max(1000, ...keys.map(k => monthMap[k].paid + monthMap[k].remaining));
+        const chartH = 190;
+        const barW = 44;
+        const gap = 36;
+        const padLeft = 48;
+        const svgW = Math.max(460, padLeft + keys.length * (barW + gap) + 20);
+
+        const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+        const formatMonth = (ym) => {
+          const parts = ym.split('-');
+          const mIdx = parseInt(parts[1], 10) - 1;
+          return (monthNames[mIdx] || ym) + ' ' + (parts[0] ? parts[0].slice(2) : '');
+        };
+
+        let gridLines = '';
+        [0, 0.5, 1].forEach(ratio => {
+          const y = chartH - ratio * (chartH - 24);
+          const label = fmtCurrency(Math.round(maxVal * ratio));
+          gridLines += `<line x1="${padLeft}" y1="${y}" x2="${svgW}" y2="${y}" stroke="#E2E1ED" stroke-dasharray="3 3" />`;
+          gridLines += `<text x="${padLeft - 8}" y="${y + 4}" text-anchor="end" fill="#434655" font-size="11" font-family="Spline Sans Mono, monospace">${label}</text>`;
+        });
+
+        let bars = '';
+        keys.forEach((k, idx) => {
+          const x = padLeft + 16 + idx * (barW + gap);
+          const paidH = (monthMap[k].paid / maxVal) * (chartH - 24);
+          const remH = (monthMap[k].remaining / maxVal) * (chartH - 24);
+          const yPaid = chartH - paidH;
+          const yRem = yPaid - remH;
+
+          bars += `<rect x="${x}" y="${yRem}" width="${barW}" height="${remH}" rx="4" fill="#1D4ED8" fill-opacity="0.24" />`;
+          bars += `<rect x="${x}" y="${yPaid}" width="${barW}" height="${paidH}" rx="4" fill="#006A63" />`;
+          bars += `<text x="${x + barW / 2}" y="${chartH + 18}" text-anchor="middle" fill="#434655" font-size="12" font-family="Lato, sans-serif">${formatMonth(k)}</text>`;
+        });
+
+        container.innerHTML = `
+          <svg viewBox="0 0 ${svgW} ${chartH + 28}" class="w-full h-56 min-w-[420px]" role="img" aria-label="Monthly collected and remaining revenue chart">
+            ${gridLines}
+            ${bars}
+          </svg>
+        `;
+      }
+
+      function renderCategoryBreakdown() {
+        const list = document.getElementById('category-breakdown-list');
+        const cats = ['Website', 'Product', 'Service', 'Retainer', 'Other'];
+        const totalAll = deals.reduce((s, d) => s + (Number(d.total) || 0), 0) || 1;
+
+        const rows = cats.map(c => {
+          const sum = deals.filter(d => d.category === c).reduce((s, d) => s + (Number(d.total) || 0), 0);
+          const count = deals.filter(d => d.category === c).length;
+          return { cat: c, sum, count, pct: Math.round((sum / totalAll) * 100) };
+        }).filter(r => r.count > 0);
+
+        if (rows.length === 0) {
+          list.innerHTML = '<p class="font-body text-body-md text-light-on-surface-variant">No deals logged yet.</p>';
+          return;
+        }
+
+        list.innerHTML = rows.map(r => `
+          <div class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-md text-light-on-surface">${r.cat} <span class="text-light-on-surface-variant font-body">(${r.count})</span></span>
+              <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">${fmtCurrency(r.sum)}</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div class="h-full bg-light-primary rounded-full" style="width: ${r.pct}%"></div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      function renderDealsList(targetId, items) {
+        const container = document.getElementById(targetId);
+        if (items.length === 0) {
+          container.innerHTML = `
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-8 text-center">
+              <p class="font-title text-title-md text-light-on-surface">No matching accepted deals</p>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-1">Try clearing your search filter or log a new accepted deal.</p>
+            </div>
+          `;
+          return;
+        }
+
+        const tableRows = items.map(d => {
+          const status = computeDealStatus(d);
+          const doneCount = (d.deliverables || []).filter(x => x.done).length;
+          const totalCount = (d.deliverables || []).length;
+          return `
+            <tr data-deal-id="${d.id}" class="deal-row hover:bg-light-surface-container-low transition-colors duration-state-change cursor-pointer">
+              <td class="py-4 px-4">
+                <div class="font-title text-title-md text-light-on-surface">${escapeHtml(d.client)}</div>
+                <div class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml(d.title)}</div>
+              </td>
+              <td class="py-4 px-4">
+                <span class="font-body text-body-md text-light-on-surface">${escapeHtml(d.category)}</span>
+              </td>
+              <td class="py-4 px-4 text-right">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums">${fmtCurrency(d.paid)} / ${fmtCurrency(d.total)}</span>
+              </td>
+              <td class="py-4 px-4">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${doneCount}/${totalCount} tasks</span>
+              </td>
+              <td class="py-4 px-4">
+                ${statusBadgeHtml(status)}
+              </td>
+            </tr>
+          `;
+        }).join('');
+
+        const mobileCards = items.map(d => {
+          const status = computeDealStatus(d);
+          const doneCount = (d.deliverables || []).filter(x => x.done).length;
+          const totalCount = (d.deliverables || []).length;
+          return `
+            <div
+              role="button"
+              tabindex="0"
+              data-deal-id="${d.id}"
+              data-component-id="card-interactive-2"
+              data-component-type="card"
+              data-component-variant="interactive"
+              class="deal-row bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded-md p-4 flex flex-col gap-3 cursor-pointer transition-colors duration-state-change"
+            >
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface">${escapeHtml(d.client)}</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml(d.title)}</p>
+                </div>
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums">${fmtCurrency(d.total)}</span>
+              </div>
+              <div class="flex items-center justify-between gap-2 pt-2 border-t border-light-outline-variant">
+                <span class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml(d.category)} • ${doneCount}/${totalCount} tasks</span>
+                ${statusBadgeHtml(status)}
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        container.innerHTML = `
+          <div
+            data-component-id="table-interactive"
+            data-component-type="table"
+            data-component-variant="interactive"
+            class="hidden md:block bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden"
+          >
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="py-3.5 px-4 text-light-on-surface-variant font-label text-label-md">Client &amp; Deal</th>
+                    <th scope="col" class="py-3.5 px-4 text-light-on-surface-variant font-label text-label-md">Category</th>
+                    <th scope="col" class="py-3.5 px-4 text-light-on-surface-variant font-label text-label-md text-right">Paid / Total</th>
+                    <th scope="col" class="py-3.5 px-4 text-light-on-surface-variant font-label text-label-md">Deliverables</th>
+                    <th scope="col" class="py-3.5 px-4 text-light-on-surface-variant font-label text-label-md">Status</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  ${tableRows}
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="md:hidden flex flex-col gap-3">
+            ${mobileCards}
+          </div>
+        `;
+
+        container.querySelectorAll('.deal-row').forEach(el => {
+          el.addEventListener('click', () => openDrawer(el.getAttribute('data-deal-id')));
+        });
+      }
+
+      function getFilteredDeals() {
+        return deals.filter(d => {
+          const matchesCat = activeCategory === 'All' || d.category === activeCategory;
+          const status = computeDealStatus(d);
+          const matchesStatus = activeStatus === 'All' || status === activeStatus;
+          const q = searchQuery.trim().toLowerCase();
+          const matchesSearch = !q ||
+            (d.client || '').toLowerCase().includes(q) ||
+            (d.title || '').toLowerCase().includes(q) ||
+            (d.notes || '').toLowerCase().includes(q);
+          return matchesCat && matchesStatus && matchesSearch;
+        });
+      }
+
+      function generateExportText(format) {
+        if (format === 'json') {
+          return JSON.stringify(deals, null, 2);
+        }
+        if (format === 'summary') {
+          const totalVal = deals.reduce((s, d) => s + (Number(d.total) || 0), 0);
+          const collected = deals.reduce((s, d) => s + (Number(d.paid) || 0), 0);
+          const lines = [
+            'MISHRAJ MANNAGE — ACCEPTED DEALS SUMMARY',
+            `Total Deal Value: ${fmtCurrency(totalVal)}`,
+            `Collected Revenue: ${fmtCurrency(collected)}`,
+            `Pending Balance: ${fmtCurrency(Math.max(0, totalVal - collected))}`,
+            '',
+            'CLIENT BREAKDOWN:',
+            ...deals.map(d => `- ${d.client} | ${d.title} (${d.category}) — Paid ${fmtCurrency(d.paid)} of ${fmtCurrency(d.total)} [${computeDealStatus(d)}]`)
+          ];
+          return lines.join('\n');
+        }
+        // CSV
+        const header = ['ID', 'Client', 'Contact', 'Deal Title', 'Category', 'Currency', 'Total', 'Paid', 'Balance', 'Status', 'Due Date'].join(',');
+        const rows = deals.map(d => {
+          const tot = Math.round(fromBaseInr(d.total) * 100) / 100;
+          const pd = Math.round(fromBaseInr(d.paid) * 100) / 100;
+          const bal = Math.max(0, Math.round((tot - pd) * 100) / 100);
+          return [
+            d.id,
+            `"${(d.client || '').replace(/"/g, '""')}"`,
+            `"${(d.contact || '').replace(/"/g, '""')}"`,
+            `"${(d.title || '').replace(/"/g, '""')}"`,
+            d.category,
+            activeCurrency,
+            tot,
+            pd,
+            bal,
+            `"${computeDealStatus(d)}"`,
+            d.dueDate || ''
+          ].join(',');
+        });
+        return [header, ...rows].join('\n');
+      }
+
+      function updateExportPreview(format) {
+        currentExportFormat = format;
+        const labels = { csv: 'CSV', json: 'JSON', summary: 'Printable Summary' };
+        document.getElementById('export-preview-title').textContent = `Live Export Preview (${labels[format]})`;
+        document.getElementById('export-preview-output').value = generateExportText(format);
+      }
+
+      function renderAll() {
+        syncCurrencyUI();
+        renderKPIs();
+        renderRevenueChart();
+        renderCategoryBreakdown();
+        renderDealsList('overview-deals-container', deals.slice(0, 4));
+        renderDealsList('full-deals-container', getFilteredDeals());
+        updateExportPreview(currentExportFormat);
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      // Tabs
+      function switchTab(tab) {
+        activeTab = tab;
+        ['overview', 'deals', 'export'].forEach(t => {
+          const panel = document.getElementById(`panel-${t}`);
+          if (t === tab) {
+            panel.classList.remove('hidden');
+            panel.classList.add('flex');
+          } else {
+            panel.classList.add('hidden');
+            panel.classList.remove('flex');
+          }
+        });
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+          const isMatch = btn.getAttribute('data-tab') === tab;
+          btn.classList.toggle('border-light-primary', isMatch);
+          btn.classList.toggle('text-light-primary', isMatch);
+          btn.classList.toggle('border-transparent', !isMatch);
+          btn.classList.toggle('text-light-on-surface-variant', !isMatch);
+        });
+      }
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.getAttribute('data-tab')));
+      });
+      document.getElementById('btn-view-all-deals').addEventListener('click', () => switchTab('deals'));
+      document.getElementById('btn-quick-export').addEventListener('click', () => switchTab('export'));
+
+      // Filters
+      document.getElementById('search-deals-input').addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        renderDealsList('full-deals-container', getFilteredDeals());
+      });
+      document.getElementById('status-filter-select').addEventListener('change', (e) => {
+        activeStatus = e.target.value;
+        renderDealsList('full-deals-container', getFilteredDeals());
+      });
+      document.querySelectorAll('.cat-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.getAttribute('data-cat');
+          document.querySelectorAll('.cat-filter-btn').forEach(b => {
+            const active = b.getAttribute('data-cat') === activeCategory;
+            b.classList.toggle('bg-light-primary', active);
+            b.classList.toggle('text-light-on-primary', active);
+            b.classList.toggle('bg-light-surface-container', !active);
+            b.classList.toggle('text-light-on-surface-variant', !active);
+          });
+          renderDealsList('full-deals-container', getFilteredDeals());
+        });
+      });
+
+      // Add / Edit Modal
+      const modalBackdrop = document.getElementById('deal-modal-backdrop');
+      let dashClientMode = 'existing';
+      const dashModeExistingBtn = document.getElementById('dash-mode-existing');
+      const dashModeNewBtn = document.getElementById('dash-mode-new');
+      const dashExistingWrap = document.getElementById('dash-existing-client-wrap');
+      const dashNewWrap = document.getElementById('dash-new-client-wrap');
+      const dashExistingSelect = document.getElementById('dash-existing-client-select');
+
+      function setDashClientMode(mode) {
+        dashClientMode = mode;
+        const isEx = mode === 'existing';
+        dashModeExistingBtn.classList.toggle('bg-light-primary', isEx);
+        dashModeExistingBtn.classList.toggle('text-light-on-primary', isEx);
+        dashModeExistingBtn.classList.toggle('text-light-on-surface-variant', !isEx);
+        dashModeNewBtn.classList.toggle('bg-light-primary', !isEx);
+        dashModeNewBtn.classList.toggle('text-light-on-primary', !isEx);
+        dashModeNewBtn.classList.toggle('text-light-on-surface-variant', isEx);
+        dashExistingWrap.classList.toggle('hidden', !isEx);
+        dashNewWrap.classList.toggle('hidden', isEx);
+      }
+
+      dashModeExistingBtn.addEventListener('click', () => setDashClientMode('existing'));
+      dashModeNewBtn.addEventListener('click', () => setDashClientMode('new'));
+
+      function populateDashClients(preselectName) {
+        const map = {};
+        deals.forEach(d => {
+          const name = (d.client || '').trim();
+          if (!name) return;
+          if (!map[name]) map[name] = { client: name, contact: d.contact || '', count: 0 };
+          if (!map[name].contact && d.contact) map[name].contact = d.contact;
+          map[name].count += 1;
+        });
+        const list = Object.values(map);
+        dashExistingSelect.innerHTML = list.map(c =>
+          `<option value="${escapeHtml(c.client)}" data-contact="${escapeHtml(c.contact)}">${escapeHtml(c.client)} (${c.count} deal${c.count === 1 ? '' : 's'})</option>`
+        ).join('');
+        if (preselectName && map[preselectName]) dashExistingSelect.value = preselectName;
+      }
+
+      function openDealModal(deal) {
+        document.getElementById('deal-modal-title').textContent = deal ? 'Edit Accepted Deal' : 'Log Accepted Deal';
+        document.getElementById('form-deal-id').value = deal ? deal.id : '';
+        populateDashClients(deal ? deal.client : null);
+        if (deal) {
+          setDashClientMode('new');
+        } else {
+          setDashClientMode(deals.length > 0 ? 'existing' : 'new');
+        }
+        document.getElementById('form-client').value = deal ? deal.client : '';
+        document.getElementById('form-contact').value = deal ? deal.contact : '';
+        document.getElementById('form-title').value = deal ? deal.title : '';
+        document.getElementById('form-category').value = deal ? deal.category : 'Website';
+        document.getElementById('form-total').value = deal ? Math.round(fromBaseInr(deal.total) * 100) / 100 : '';
+        document.getElementById('form-paid').value = deal ? Math.round(fromBaseInr(deal.paid) * 100) / 100 : '0';
+        document.getElementById('form-due').value = deal ? (deal.dueDate || '') : '';
+        document.getElementById('form-deliverables').value = deal ? (deal.deliverables || []).map(x => x.text).join('\n') : '';
+        document.getElementById('form-notes').value = deal ? (deal.notes || '') : '';
+        modalBackdrop.classList.remove('hidden');
+      }
+
+      document.getElementById('btn-open-new-deal').addEventListener('click', () => openDealModal(null));
+      document.getElementById('btn-close-deal-modal').addEventListener('click', () => modalBackdrop.classList.add('hidden'));
+      document.getElementById('btn-cancel-deal-modal').addEventListener('click', () => modalBackdrop.classList.add('hidden'));
+
+      document.getElementById('deal-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const existingId = document.getElementById('form-deal-id').value;
+        const delivLines = document.getElementById('form-deliverables').value
+          .split('\n')
+          .map(s => s.trim())
+          .filter(Boolean);
+
+        let clientName = '';
+        let clientContact = '';
+        if (dashClientMode === 'existing' && dashExistingSelect.value) {
+          clientName = dashExistingSelect.value;
+          const opt = dashExistingSelect.options[dashExistingSelect.selectedIndex];
+          clientContact = opt ? (opt.getAttribute('data-contact') || '') : '';
+        } else {
+          clientName = document.getElementById('form-client').value.trim();
+          clientContact = document.getElementById('form-contact').value.trim();
+        }
+        if (!clientName) return;
+
+        const existingDeal = existingId ? deals.find(d => d.id === existingId) : null;
+        const newDeal = {
+          id: existingId || ('DL-' + Math.floor(1060 + Math.random() * 900)),
+          client: clientName,
+          contact: clientContact,
+          title: document.getElementById('form-title').value.trim(),
+          category: document.getElementById('form-category').value,
+          total: Math.round(toBaseInr(parseFloat(document.getElementById('form-total').value) || 0)),
+          paid: Math.round(toBaseInr(parseFloat(document.getElementById('form-paid').value) || 0)),
+          acceptedDate: existingDeal ? existingDeal.acceptedDate : new Date().toISOString().slice(0, 10),
+          dueDate: document.getElementById('form-due').value,
+          notes: document.getElementById('form-notes').value.trim(),
+          deliverables: delivLines.map((text, idx) => ({
+            text,
+            done: existingDeal && existingDeal.deliverables[idx] ? existingDeal.deliverables[idx].done : false
+          }))
+        };
+
+        if (existingDeal) {
+          deals = deals.map(d => d.id === existingId ? newDeal : d);
+        } else {
+          deals.unshift(newDeal);
+        }
+        safeWriteStorage(deals);
+        modalBackdrop.classList.add('hidden');
+        renderAll();
+        if (selectedDealId === existingId) openDrawer(existingId);
+      });
+
+      // Detail Drawer
+      const drawerBackdrop = document.getElementById('drawer-backdrop');
+      function openDrawer(id) {
+        const d = deals.find(x => x.id === id);
+        if (!d) return;
+        selectedDealId = id;
+        document.getElementById('drawer-category-badge').textContent = d.category;
+        document.getElementById('drawer-deal-title').textContent = d.title;
+        document.getElementById('drawer-client-info').textContent = `${d.client}${d.contact ? ' • ' + d.contact : ''}`;
+
+        const total = Number(d.total) || 0;
+        const paid = Number(d.paid) || 0;
+        const pct = total > 0 ? Math.min(100, Math.round((paid / total) * 100)) : 0;
+        document.getElementById('drawer-payment-ratio').textContent = `${fmtCurrency(paid)} / ${fmtCurrency(total)}`;
+        document.getElementById('drawer-payment-bar').style.width = `${pct}%`;
+        document.getElementById('drawer-notes').textContent = d.notes || 'No terms or notes recorded.';
+
+        const list = document.getElementById('drawer-deliverables-list');
+        const delivs = d.deliverables || [];
+        const doneCount = delivs.filter(x => x.done).length;
+        document.getElementById('drawer-deliverables-count').textContent = `${doneCount}/${delivs.length}`;
+
+        if (delivs.length === 0) {
+          list.innerHTML = '<p class="font-body text-body-sm text-light-on-surface-variant">No deliverables listed.</p>';
+        } else {
+          list.innerHTML = delivs.map((item, idx) => `
+            <label class="flex items-center gap-3 p-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:bg-light-surface-container-low">
+              <input type="checkbox" data-deliv-idx="${idx}" ${item.done ? 'checked' : ''} class="deliv-checkbox rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md ${item.done ? 'line-through text-light-on-surface-variant' : 'text-light-on-surface'}">${escapeHtml(item.text)}</span>
+            </label>
+          `).join('');
+
+          list.querySelectorAll('.deliv-checkbox').forEach(cb => {
+            cb.addEventListener('change', (e) => {
+              const idx = parseInt(e.target.getAttribute('data-deliv-idx'), 10);
+              d.deliverables[idx].done = e.target.checked;
+              safeWriteStorage(deals);
+              renderAll();
+              openDrawer(d.id);
+            });
+          });
+        }
+
+        drawerBackdrop.classList.remove('hidden');
+      }
+
+      document.getElementById('btn-close-drawer').addEventListener('click', () => {
+        drawerBackdrop.classList.add('hidden');
+        selectedDealId = null;
+      });
+
+      document.getElementById('btn-record-payment').addEventListener('click', () => {
+        const d = deals.find(x => x.id === selectedDealId);
+        if (!d) return;
+        const input = document.getElementById('drawer-add-payment-input');
+        const rawAmt = parseFloat(input.value);
+        if (!rawAmt || rawAmt <= 0) return;
+        const inrAmt = Math.round(toBaseInr(rawAmt));
+        d.paid = Math.min(Number(d.total) || inrAmt, (Number(d.paid) || 0) + inrAmt);
+        input.value = '';
+        safeWriteStorage(deals);
+        renderAll();
+        openDrawer(d.id);
+      });
+
+      document.getElementById('currency-select').addEventListener('change', (e) => {
+        const next = e.target.value;
+        if (!CURRENCIES[next]) return;
+        activeCurrency = next;
+        safeWriteCurrency(activeCurrency);
+        renderAll();
+        if (selectedDealId) openDrawer(selectedDealId);
+      });
+
+      document.getElementById('btn-drawer-receipt').addEventListener('click', () => {
+        try {
+          if (selectedDealId) window.localStorage.setItem('mishraj_selected_invoice_deal_v1', selectedDealId);
+        } catch (e) {}
+      });
+
+      document.getElementById('btn-edit-deal').addEventListener('click', () => {
+        const d = deals.find(x => x.id === selectedDealId);
+        if (!d) return;
+        drawerBackdrop.classList.add('hidden');
+        openDealModal(d);
+      });
+
+      document.getElementById('btn-delete-deal').addEventListener('click', () => {
+        if (!selectedDealId) return;
+        deals = deals.filter(x => x.id !== selectedDealId);
+        safeWriteStorage(deals);
+        drawerBackdrop.classList.add('hidden');
+        selectedDealId = null;
+        renderAll();
+      });
+
+      // Export & Restore
+      document.querySelectorAll('.btn-preview-export').forEach(btn => {
+        btn.addEventListener('click', () => updateExportPreview(btn.getAttribute('data-export-format')));
+      });
+
+      document.querySelectorAll('.btn-copy-export').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const fmt = btn.getAttribute('data-copy-format');
+          updateExportPreview(fmt);
+          const text = generateExportText(fmt);
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(text);
+            }
+          } catch (e) {}
+          const badge = document.getElementById('copy-feedback-badge');
+          badge.classList.remove('hidden');
+          setTimeout(() => badge.classList.add('hidden'), 2000);
+        });
+      });
+
+      document.getElementById('btn-restore-json').addEventListener('click', () => {
+        const raw = document.getElementById('import-json-input').value.trim();
+        const msg = document.getElementById('import-status-msg');
+        try {
+          const parsed = JSON.parse(raw);
+          if (!Array.isArray(parsed)) throw new Error('Expected an array');
+          deals = parsed;
+          safeWriteStorage(deals);
+          renderAll();
+          msg.textContent = `Restored ${deals.length} deals successfully.`;
+          msg.className = 'font-body text-body-sm text-light-secondary';
+        } catch (e) {
+          msg.textContent = 'Invalid JSON format. Paste an exported DealLedger JSON array.';
+          msg.className = 'font-body text-body-sm text-light-error';
+        }
+      });
+
+      renderAll();
+    })();
+  </script>
+
+
+</body></html>

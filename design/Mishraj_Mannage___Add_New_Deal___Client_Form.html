@@ -1,0 +1,426 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mishraj Mannage — Add New Deal &amp; Client Form</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0e85c88e14d333e5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#0F766E',
+        'success': '#006A63',
+        'on-success': '#FFFFFF',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCF',
+        'light-on-tertiary-container': '#5C1900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <!-- Modal/Overlay Screen Container (unclipped so full form renders cleanly) -->
+  <div class="min-h-screen bg-light-on-surface/40 flex items-center justify-center p-4 sm:p-8">
+    <main role="dialog" aria-modal="true" aria-labelledby="modal-heading" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md w-full max-w-2xl p-6 sm:p-8 flex flex-col gap-6">
+      <!-- Modal Header -->
+      <header class="flex items-start justify-between gap-4 pb-4 border-b border-light-outline-variant">
+        <div>
+          <h1 id="modal-heading" class="font-headline text-headline-lg text-light-on-surface">Log Accepted Deal</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-1">Attach a new deal to an existing client or register a new client locally.</p>
+        </div>
+        <button type="button" aria-label="Close modal" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <form id="add-deal-screen-form" class="flex flex-col gap-6">
+        <!-- Step 1: Client Selection Mode (Existing vs New) -->
+        <section aria-label="Client selection" class="flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h2 class="font-title text-title-md text-light-on-surface">1. Client Details</h2>
+            <div class="inline-flex rounded bg-light-surface-container p-1 border border-light-outline-variant" role="tablist" aria-label="Client type">
+              <button type="button" id="mode-existing-btn" role="tab" aria-selected="true" class="px-3.5 py-1.5 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change">
+                Existing Client
+              </button>
+              <button type="button" id="mode-new-btn" role="tab" aria-selected="false" class="px-3.5 py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+                New Client
+              </button>
+            </div>
+          </div>
+
+          <!-- Existing Client Picker -->
+          <div id="existing-client-panel" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-4 flex flex-col gap-3">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Select Client *</span>
+              <select id="existing-client-select" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                <!-- Populated by JS -->
+              </select>
+            </label>
+
+            <!-- Client Multi-Deal Summary Strip -->
+            <div id="existing-client-summary" class="flex flex-wrap items-center justify-between gap-2 pt-1 text-body-sm text-light-on-surface-variant">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">person_check</span>
+                <span id="existing-client-contact">claire@northwindroasters.com</span>
+              </div>
+              <span id="existing-client-deals-badge" data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md tabular-nums">
+                1 existing deal • ₹85,000
+              </span>
+            </div>
+          </div>
+
+          <!-- New Client Fields -->
+          <div id="new-client-panel" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-4 bg-light-surface-container-low border border-light-outline-variant rounded-md p-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Client / Business Name *</span>
+              <input id="new-client-name" type="text" placeholder="e.g., Harborview Bakery" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Phone or Email</span>
+              <input id="new-client-contact" type="text" placeholder="+91 98201 44321 or email" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+          </div>
+        </section>
+
+        <!-- Step 2: Accepted Deal Details -->
+        <section aria-label="Deal terms and amounts" class="flex flex-col gap-4">
+          <h2 class="font-title text-title-md text-light-on-surface">2. Accepted Deal Details</h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <label class="sm:col-span-2 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Deal / Project Title *</span>
+              <input id="deal-title-input" type="text" required placeholder="e.g., Phase 2 Mobile App &amp; Checkout" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Offering Type</span>
+              <select id="deal-category-select" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                <option value="Website">Website</option>
+                <option value="Product">Product</option>
+                <option value="Service">Service</option>
+                <option value="Retainer">Retainer</option>
+                <option value="Other">Other</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Deal Total (₹) *</span>
+              <input id="deal-total-input" type="number" min="0" step="1" required placeholder="65000" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Advance Paid (₹)</span>
+              <input id="deal-paid-input" type="number" min="0" step="1" value="0" placeholder="32500" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Due Date</span>
+              <input id="deal-due-input" type="date" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Deliverables (one per line)</span>
+            <textarea id="deal-deliverables-input" rows="3" placeholder="Design &amp; prototype sign-off
+Core build &amp; testing
+Final handoff &amp; invoice" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"></textarea>
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Deal Terms &amp; Notes</span>
+            <textarea id="deal-notes-input" rows="2" placeholder="50% advance via UPI/NEFT; remaining 50% on final delivery." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"></textarea>
+          </label>
+        </section>
+
+        <!-- Footer Actions -->
+        <footer class="pt-4 border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-3">
+          <span id="form-save-status" class="font-body text-body-sm text-light-secondary"></span>
+          <div class="flex items-center gap-3">
+            <button type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Cancel</span>
+            </button>
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Save Accepted Deal</span>
+            </button>
+          </div>
+        </footer>
+      </form>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'dealledger_accepted_deals_inr_v1';
+      const FALLBACK_CLIENTS = [
+        { client: 'Northwind Roasters', contact: 'claire@northwindroasters.com', total: 85000, count: 1 },
+        { client: 'Alder & Co. Architecture', contact: '+91 98201 44321', total: 48000, count: 1 },
+        { client: 'Kestrel Hardware', contact: 'ops@kestrelgear.io', total: 145000, count: 1 },
+        { client: 'Bramble Wellness', contact: 'hello@bramblewell.com', total: 35000, count: 1 }
+      ];
+
+      function readDeals() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (!raw) return null;
+          const parsed = JSON.parse(raw);
+          return Array.isArray(parsed) ? parsed : null;
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function writeDeals(data) {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+          return true;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      let clientMode = 'existing';
+      const existingBtn = document.getElementById('mode-existing-btn');
+      const newBtn = document.getElementById('mode-new-btn');
+      const existingPanel = document.getElementById('existing-client-panel');
+      const newPanel = document.getElementById('new-client-panel');
+      const clientSelect = document.getElementById('existing-client-select');
+
+      function buildClientList() {
+        const stored = readDeals();
+        if (!stored || stored.length === 0) return FALLBACK_CLIENTS;
+        const map = {};
+        stored.forEach(d => {
+          const name = (d.client || '').trim();
+          if (!name) return;
+          if (!map[name]) {
+            map[name] = { client: name, contact: d.contact || '', total: 0, count: 0 };
+          }
+          if (!map[name].contact && d.contact) map[name].contact = d.contact;
+          map[name].total += Number(d.total) || 0;
+          map[name].count += 1;
+        });
+        return Object.values(map);
+      }
+
+      function renderClientOptions() {
+        const clients = buildClientList();
+        clientSelect.innerHTML = clients.map(c =>
+          `<option value="${c.client.replace(/"/g, '&quot;')}">${c.client} (${c.count} deal${c.count === 1 ? '' : 's'})</option>`
+        ).join('');
+        updateClientSummary(clients);
+      }
+
+      function updateClientSummary(clients) {
+        const list = clients || buildClientList();
+        const selected = list.find(c => c.client === clientSelect.value) || list[0];
+        if (!selected) return;
+        document.getElementById('existing-client-contact').textContent = selected.contact || 'No contact saved';
+        document.getElementById('existing-client-deals-badge').textContent =
+          `${selected.count} existing deal${selected.count === 1 ? '' : 's'} • ₹${selected.total.toLocaleString('en-IN')}`;
+      }
+
+      function setMode(mode) {
+        clientMode = mode;
+        const isExisting = mode === 'existing';
+        existingBtn.setAttribute('aria-selected', String(isExisting));
+        newBtn.setAttribute('aria-selected', String(!isExisting));
+
+        existingBtn.classList.toggle('bg-light-primary', isExisting);
+        existingBtn.classList.toggle('text-light-on-primary', isExisting);
+        existingBtn.classList.toggle('text-light-on-surface-variant', !isExisting);
+
+        newBtn.classList.toggle('bg-light-primary', !isExisting);
+        newBtn.classList.toggle('text-light-on-primary', !isExisting);
+        newBtn.classList.toggle('text-light-on-surface-variant', isExisting);
+
+        existingPanel.classList.toggle('hidden', !isExisting);
+        newPanel.classList.toggle('hidden', isExisting);
+      }
+
+      existingBtn.addEventListener('click', () => setMode('existing'));
+      newBtn.addEventListener('click', () => setMode('new'));
+      clientSelect.addEventListener('change', () => updateClientSummary());
+
+      document.getElementById('add-deal-screen-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const clients = buildClientList();
+        let clientName = '';
+        let contact = '';
+
+        if (clientMode === 'existing') {
+          const picked = clients.find(c => c.client === clientSelect.value);
+          clientName = picked ? picked.client : '';
+          contact = picked ? picked.contact : '';
+        } else {
+          clientName = document.getElementById('new-client-name').value.trim();
+          contact = document.getElementById('new-client-contact').value.trim();
+        }
+        if (!clientName) return;
+
+        const delivs = document.getElementById('deal-deliverables-input').value
+          .split('\n').map(s => s.trim()).filter(Boolean)
+          .map(text => ({ text, done: false }));
+
+        const newDeal = {
+          id: 'DL-' + Math.floor(1060 + Math.random() * 900),
+          client: clientName,
+          contact,
+          title: document.getElementById('deal-title-input').value.trim(),
+          category: document.getElementById('deal-category-select').value,
+          total: parseFloat(document.getElementById('deal-total-input').value) || 0,
+          paid: parseFloat(document.getElementById('deal-paid-input').value) || 0,
+          acceptedDate: new Date().toISOString().slice(0, 10),
+          dueDate: document.getElementById('deal-due-input').value,
+          notes: document.getElementById('deal-notes-input').value.trim(),
+          deliverables: delivs
+        };
+
+        const current = readDeals() || [];
+        current.unshift(newDeal);
+        writeDeals(current);
+        renderClientOptions();
+        document.getElementById('form-save-status').textContent = `Saved deal for ${clientName} locally.`;
+        document.getElementById('deal-title-input').value = '';
+        document.getElementById('deal-total-input').value = '';
+        document.getElementById('deal-paid-input').value = '0';
+        document.getElementById('deal-deliverables-input').value = '';
+        document.getElementById('deal-notes-input').value = '';
+      });
+
+      renderClientOptions();
+    })();
+  </script>
+
+
+</body></html>

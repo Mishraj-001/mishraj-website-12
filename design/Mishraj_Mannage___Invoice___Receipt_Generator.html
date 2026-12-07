@@ -1,0 +1,742 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mishraj Mannage — Invoice &amp; Receipt Generator</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0e85c88e14d333e5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#0F766E',
+        'success': '#006A63',
+        'on-success': '#FFFFFF',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCF',
+        'light-on-tertiary-container': '#5C1900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col">
+    <!-- Contextual Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 py-4">
+          <div class="flex items-center gap-3">
+            <a href="../client-deals-dashboard/ClientDealsDashboard.html" class="inline-flex items-center gap-1.5 px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span>Dashboard</span>
+            </a>
+            <div class="hidden sm:flex items-center gap-2 pl-2 border-l border-light-outline-variant">
+              <span class="font-headline text-headline-md text-light-on-surface">Mishraj Mannage</span>
+              <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">receipt_long</span>
+                <span>Invoice &amp; Receipt</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 sm:gap-3">
+            <label class="inline-flex items-center gap-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest px-2.5 py-2 text-light-on-surface">
+              <span class="sr-only">Display currency</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">currency_rupee</span>
+              <select id="currency-select" aria-label="Currency mode" class="border-0 bg-transparent p-0 pr-6 font-label text-label-md text-light-on-surface focus:ring-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary cursor-pointer">
+                <option value="INR">INR (₹)</option>
+                <option value="USD">USD ($)</option>
+                <option value="EUR">EUR (€)</option>
+                <option value="GBP">GBP (£)</option>
+                <option value="AED">AED</option>
+              </select>
+            </label>
+
+            <button id="btn-copy-receipt" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+              <span id="copy-receipt-label" data-design-text-token="label-lg" class="font-label text-label-lg">Copy Receipt</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 2-Column Workspace -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+      <!-- Left Controls Panel (5 cols) -->
+      <section aria-label="Invoice and receipt settings" class="lg:col-span-5 flex flex-col gap-6">
+        <!-- Client & Deal Picker -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+          <div class="flex items-center justify-between gap-2">
+            <h1 class="font-headline text-headline-md text-light-on-surface">1. Select Client &amp; Deal</h1>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Client</span>
+            <select id="inv-client-select" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"></select>
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Deal Scope</span>
+            <select id="inv-deal-select" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"></select>
+          </label>
+
+          <!-- Document Type Toggle -->
+          <div class="flex flex-col gap-1.5 pt-1">
+            <span class="font-label text-label-md text-light-on-surface">Document Type</span>
+            <div class="grid grid-cols-2 rounded bg-light-surface-container p-1 border border-light-outline-variant" role="tablist" aria-label="Document type">
+              <button type="button" id="doc-type-receipt" class="py-2 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change">Payment Receipt</button>
+              <button type="button" id="doc-type-invoice" class="py-2 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Deal Invoice</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">GST / Tax (%)</span>
+              <input id="inv-tax-input" type="number" min="0" max="50" step="0.5" value="0" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Issue Date</span>
+              <input id="inv-date-input" type="date" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            </label>
+          </div>
+        </article>
+
+        <!-- Your Business Details (Saved Locally) -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="font-title text-title-lg text-light-on-surface">2. Your Business Details</h2>
+            <span class="font-body text-body-sm text-light-secondary">Saved locally</span>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Business / Sender Name</span>
+            <input id="biz-name" type="text" value="Mishraj Mannage" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          </label>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Phone / Email</span>
+              <input id="biz-contact" type="text" value="billing@mishrajmannage.in" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">GSTIN / Tax ID (Optional)</span>
+              <input id="biz-tax-id" type="text" placeholder="e.g., 27AABCU9603R1ZM" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-mono text-mono-sm text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Payment / Thank-You Note</span>
+            <textarea id="biz-footer-note" rows="2" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">Thank you for your business. Payment received via UPI / NEFT.</textarea>
+          </label>
+        </article>
+      </section>
+
+      <!-- Right Live Receipt / Invoice Preview (7 cols) -->
+      <section aria-label="Live receipt and invoice preview" class="lg:col-span-7">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 sm:p-10 flex flex-col gap-8">
+          <!-- Document Header -->
+          <header class="flex flex-wrap items-start justify-between gap-4 pb-6 border-b border-light-outline-variant">
+            <div>
+              <p id="prev-doc-label" class="font-label text-label-md text-light-primary uppercase tracking-wider">PAYMENT RECEIPT</p>
+              <h2 id="prev-biz-name" class="font-headline text-headline-lg text-light-on-surface mt-1">Mishraj Mannage</h2>
+              <p id="prev-biz-contact" class="font-body text-body-sm text-light-on-surface-variant mt-0.5">billing@mishrajmannage.in</p>
+              <p id="prev-biz-tax" class="font-mono text-mono-sm text-light-on-surface-variant mt-0.5"></p>
+            </div>
+            <div class="text-left sm:text-right flex flex-col sm:items-end gap-1.5">
+              <span id="prev-status-badge" class="inline-flex items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">PAID IN FULL</span>
+              <p id="prev-doc-number" class="font-mono text-mono-md text-light-on-surface mt-1">RCP-1042</p>
+              <p id="prev-doc-date" class="font-body text-body-sm text-light-on-surface-variant">Issued Dec 6, 2026</p>
+            </div>
+          </header>
+
+          <!-- Bill To -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-light-surface-container-low border border-light-outline-variant rounded-md p-4">
+            <div>
+              <span class="font-label text-label-md text-light-on-surface-variant">Issued To</span>
+              <p id="prev-client-name" class="font-title text-title-md text-light-on-surface mt-0.5">Northwind Roasters</p>
+              <p id="prev-client-contact" class="font-body text-body-sm text-light-on-surface-variant">claire@northwindroasters.com</p>
+            </div>
+            <div class="sm:text-right">
+              <span class="font-label text-label-md text-light-on-surface-variant">Deal Reference</span>
+              <p id="prev-deal-ref" class="font-mono text-mono-md text-light-on-surface mt-0.5">DL-1042</p>
+              <p id="prev-deal-cat" class="font-body text-body-sm text-light-on-surface-variant">Website</p>
+            </div>
+          </div>
+
+          <!-- Line Items Table -->
+          <div class="border border-light-outline-variant rounded overflow-hidden">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="py-3 px-4 font-label text-label-md text-light-on-surface-variant">Description &amp; Deliverables</th>
+                  <th scope="col" class="py-3 px-4 font-label text-label-md text-light-on-surface-variant text-right">Amount</th>
+                </tr>
+              </thead>
+              <tbody id="prev-line-items" class="divide-y divide-light-outline-variant">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Totals Summary -->
+          <div class="flex flex-col items-end gap-2 pt-2">
+            <div class="w-full sm:w-72 flex flex-col gap-2">
+              <div class="flex items-center justify-between text-body-md text-light-on-surface-variant">
+                <span>Subtotal</span>
+                <span id="prev-subtotal" class="font-mono text-mono-md text-light-on-surface tabular-nums">₹0</span>
+              </div>
+              <div id="prev-tax-row" class="hidden flex items-center justify-between text-body-md text-light-on-surface-variant">
+                <span id="prev-tax-label">GST (0%)</span>
+                <span id="prev-tax-amt" class="font-mono text-mono-md text-light-on-surface tabular-nums">₹0</span>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant font-title text-title-md text-light-on-surface">
+                <span>Total Deal Value</span>
+                <span id="prev-grand-total" class="font-mono text-mono-md tabular-nums">₹0</span>
+              </div>
+              <div class="flex items-center justify-between text-body-md text-light-secondary">
+                <span>Amount Paid</span>
+                <span id="prev-paid-amt" class="font-mono text-mono-md tabular-nums">₹0</span>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant font-title text-title-md text-light-on-surface">
+                <span>Balance Due</span>
+                <span id="prev-balance-due" class="font-mono text-mono-md tabular-nums">₹0</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Note -->
+          <footer class="pt-5 border-t border-light-outline-variant">
+            <p id="prev-footer-note" class="font-body text-body-sm text-light-on-surface-variant text-balance"></p>
+          </footer>
+        </article>
+
+        <!-- Bottom Download Action Bar -->
+        <div class="mt-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-3">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <label class="flex items-center gap-2">
+              <span class="font-label text-label-md text-light-on-surface-variant">Format:</span>
+              <select id="download-format-select" aria-label="Download format" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <option value="html">HTML Document (.html)</option>
+                <option value="csv">CSV Spreadsheet (.csv)</option>
+                <option value="json">JSON Data (.json)</option>
+                <option value="txt">Text Receipt (.txt)</option>
+              </select>
+            </label>
+
+            <button id="btn-download-invoice" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+              <span id="download-btn-label" data-design-text-token="label-lg" class="font-label text-label-lg">Download</span>
+            </button>
+          </div>
+
+          <div id="download-output-wrap" class="hidden flex-col gap-2 pt-2 border-t border-light-outline-variant">
+            <div class="flex items-center justify-between gap-2">
+              <span id="download-status-text" class="font-body text-body-sm text-light-secondary">Ready &amp; copied to clipboard</span>
+              <button id="btn-hide-download-out" type="button" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Hide</button>
+            </div>
+            <textarea id="download-output-preview" readonly rows="5" aria-label="Generated export content" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low p-3 font-mono text-mono-sm text-light-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"></textarea>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'dealledger_accepted_deals_inr_v1';
+      const CURRENCY_KEY = 'dealledger_currency_v1';
+      const BIZ_KEY = 'mishraj_business_profile_v1';
+
+      const CURRENCIES = {
+        INR: { symbol: '₹', locale: 'en-IN', rate: 1 },
+        USD: { symbol: '$', locale: 'en-US', rate: 1 / 84.5 },
+        EUR: { symbol: '€', locale: 'de-DE', rate: 1 / 91.2 },
+        GBP: { symbol: '£', locale: 'en-GB', rate: 1 / 107.0 },
+        AED: { symbol: 'AED ', locale: 'en-AE', rate: 1 / 23.0 }
+      };
+
+      const FALLBACK_DEALS = [
+        {
+          id: 'DL-1045',
+          client: 'Alder & Co. Architecture',
+          contact: '+91 98201 44321',
+          title: 'Portfolio Site + CMS Training',
+          category: 'Website',
+          total: 48000,
+          paid: 48000,
+          acceptedDate: '2026-10-03',
+          dueDate: '2026-11-28',
+          notes: 'Paid in full via NEFT.',
+          deliverables: [
+            { text: 'Case study template design', done: true },
+            { text: 'Project gallery migration', done: true },
+            { text: 'Team training session', done: true }
+          ]
+        },
+        {
+          id: 'DL-1042',
+          client: 'Northwind Roasters',
+          contact: 'claire@northwindroasters.com',
+          title: 'Custom E-Commerce Website',
+          category: 'Website',
+          total: 85000,
+          paid: 63750,
+          acceptedDate: '2026-09-14',
+          dueDate: '2026-12-18',
+          notes: '50% upfront, 25% staging, 25% launch.',
+          deliverables: [
+            { text: 'Brand & homepage wireframe', done: true },
+            { text: 'Product catalog & cart checkout', done: true }
+          ]
+        }
+      ];
+
+      function safeReadDeals() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (!raw) return null;
+          const p = JSON.parse(raw);
+          return Array.isArray(p) && p.length > 0 ? p : null;
+        } catch (e) { return null; }
+      }
+
+      function safeReadCurrency() {
+        try {
+          const c = window.localStorage.getItem(CURRENCY_KEY);
+          return c && CURRENCIES[c] ? c : 'INR';
+        } catch (e) { return 'INR'; }
+      }
+
+      function safeWriteCurrency(c) {
+        try { window.localStorage.setItem(CURRENCY_KEY, c); } catch (e) {}
+      }
+
+      function safeReadBiz() {
+        try {
+          const raw = window.localStorage.getItem(BIZ_KEY);
+          return raw ? JSON.parse(raw) : null;
+        } catch (e) { return null; }
+      }
+
+      function safeWriteBiz(obj) {
+        try { window.localStorage.setItem(BIZ_KEY, JSON.stringify(obj)); } catch (e) {}
+      }
+
+      const deals = safeReadDeals() || FALLBACK_DEALS.slice();
+      let activeCurrency = safeReadCurrency();
+      let docType = 'receipt';
+
+      const biz = safeReadBiz() || {
+        name: 'Mishraj Mannage',
+        contact: 'billing@mishrajmannage.in',
+        taxId: '',
+        footer: 'Thank you for your business. Payment received via UPI / NEFT.'
+      };
+
+      document.getElementById('biz-name').value = biz.name;
+      document.getElementById('biz-contact').value = biz.contact;
+      document.getElementById('biz-tax-id').value = biz.taxId || '';
+      document.getElementById('biz-footer-note').value = biz.footer;
+      document.getElementById('inv-date-input').value = new Date().toISOString().slice(0, 10);
+
+      const fmtCurrency = (inrVal) => {
+        const cfg = CURRENCIES[activeCurrency] || CURRENCIES.INR;
+        const val = (Number(inrVal) || 0) * cfg.rate;
+        const maxDec = activeCurrency === 'INR' ? 0 : 2;
+        return cfg.symbol + val.toLocaleString(cfg.locale, { minimumFractionDigits: 0, maximumFractionDigits: maxDec });
+      };
+
+      function escapeHtml(str) {
+        return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+
+      const clientSel = document.getElementById('inv-client-select');
+      const dealSel = document.getElementById('inv-deal-select');
+
+      function populateClients() {
+        const names = [...new Set(deals.map(d => d.client).filter(Boolean))];
+        clientSel.innerHTML = names.map(n => `<option value="${escapeHtml(n)}">${escapeHtml(n)}</option>`).join('');
+      }
+
+      function populateDealsForClient() {
+        const clientDeals = deals.filter(d => d.client === clientSel.value);
+        const allOpt = clientDeals.length > 1 ? `<option value="__ALL__">All Deals Combined (${clientDeals.length})</option>` : '';
+        dealSel.innerHTML = allOpt + clientDeals.map(d =>
+          `<option value="${escapeHtml(d.id)}">${escapeHtml(d.title)} (${fmtCurrency(d.total)})</option>`
+        ).join('');
+      }
+
+      function getSelectedDeals() {
+        const clientDeals = deals.filter(d => d.client === clientSel.value);
+        if (dealSel.value === '__ALL__') return clientDeals;
+        const one = clientDeals.find(d => d.id === dealSel.value);
+        return one ? [one] : clientDeals.slice(0, 1);
+      }
+
+      function renderPreview() {
+        document.getElementById('currency-select').value = activeCurrency;
+        const selected = getSelectedDeals();
+        const clientName = clientSel.value || 'Client';
+        const contact = (selected.find(d => d.contact) || {}).contact || '';
+
+        const bName = document.getElementById('biz-name').value.trim() || 'Mishraj Mannage';
+        const bContact = document.getElementById('biz-contact').value.trim();
+        const bTax = document.getElementById('biz-tax-id').value.trim();
+        const bFooter = document.getElementById('biz-footer-note').value.trim();
+        safeWriteBiz({ name: bName, contact: bContact, taxId: bTax, footer: bFooter });
+
+        document.getElementById('prev-doc-label').textContent = docType === 'receipt' ? 'PAYMENT RECEIPT' : 'DEAL INVOICE';
+        document.getElementById('prev-biz-name').textContent = bName;
+        document.getElementById('prev-biz-contact').textContent = bContact;
+        document.getElementById('prev-biz-tax').textContent = bTax ? `Tax ID / GSTIN: ${bTax}` : '';
+        document.getElementById('prev-client-name').textContent = clientName;
+        document.getElementById('prev-client-contact').textContent = contact || 'No contact on file';
+
+        const ref = selected.length > 1 ? `${selected.length} Deals` : (selected[0] ? selected[0].id : '—');
+        document.getElementById('prev-doc-number').textContent = (docType === 'receipt' ? 'RCP-' : 'INV-') + (selected[0] ? selected[0].id.replace('DL-', '') : '1001');
+        document.getElementById('prev-doc-date').textContent = 'Issued ' + (document.getElementById('inv-date-input').value || '');
+        document.getElementById('prev-deal-ref').textContent = ref;
+        document.getElementById('prev-deal-cat').textContent = selected.length === 1 ? selected[0].category : 'Multiple Offerings';
+
+        // Line items
+        const tbody = document.getElementById('prev-line-items');
+        tbody.innerHTML = selected.map(d => {
+          const delivs = (d.deliverables || []).map(x => x.text).join(', ');
+          return `
+            <tr>
+              <td class="py-3.5 px-4">
+                <div class="font-title text-title-md text-light-on-surface">${escapeHtml(d.title)}</div>
+                ${delivs ? `<div class="font-body text-body-sm text-light-on-surface-variant mt-0.5">${escapeHtml(delivs)}</div>` : ''}
+              </td>
+              <td class="py-3.5 px-4 text-right font-mono text-mono-md text-light-on-surface tabular-nums">${fmtCurrency(d.total)}</td>
+            </tr>
+          `;
+        }).join('');
+
+        const subtotal = selected.reduce((s, d) => s + (Number(d.total) || 0), 0);
+        const paid = selected.reduce((s, d) => s + (Number(d.paid) || 0), 0);
+        const taxPct = Math.max(0, parseFloat(document.getElementById('inv-tax-input').value) || 0);
+        const taxAmt = subtotal * (taxPct / 100);
+        const grandTotal = subtotal + taxAmt;
+        const balance = Math.max(0, grandTotal - paid);
+
+        document.getElementById('prev-subtotal').textContent = fmtCurrency(subtotal);
+        const taxRow = document.getElementById('prev-tax-row');
+        if (taxPct > 0) {
+          taxRow.classList.remove('hidden');
+          document.getElementById('prev-tax-label').textContent = `GST / Tax (${taxPct}%)`;
+          document.getElementById('prev-tax-amt').textContent = fmtCurrency(taxAmt);
+        } else {
+          taxRow.classList.add('hidden');
+        }
+        document.getElementById('prev-grand-total').textContent = fmtCurrency(grandTotal);
+        document.getElementById('prev-paid-amt').textContent = fmtCurrency(paid);
+        document.getElementById('prev-balance-due').textContent = fmtCurrency(balance);
+        document.getElementById('prev-footer-note').textContent = bFooter;
+
+        const badge = document.getElementById('prev-status-badge');
+        if (balance === 0) {
+          badge.textContent = 'PAID IN FULL';
+          badge.className = 'inline-flex items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md';
+        } else {
+          badge.textContent = 'BALANCE DUE';
+          badge.className = 'inline-flex items-center px-3 py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md';
+        }
+      }
+
+      // Events
+      const btnReceipt = document.getElementById('doc-type-receipt');
+      const btnInvoice = document.getElementById('doc-type-invoice');
+      function setDocType(t) {
+        docType = t;
+        const isRec = t === 'receipt';
+        btnReceipt.classList.toggle('bg-light-primary', isRec);
+        btnReceipt.classList.toggle('text-light-on-primary', isRec);
+        btnReceipt.classList.toggle('text-light-on-surface-variant', !isRec);
+        btnInvoice.classList.toggle('bg-light-primary', !isRec);
+        btnInvoice.classList.toggle('text-light-on-primary', !isRec);
+        btnInvoice.classList.toggle('text-light-on-surface-variant', isRec);
+        renderPreview();
+      }
+      btnReceipt.addEventListener('click', () => setDocType('receipt'));
+      btnInvoice.addEventListener('click', () => setDocType('invoice'));
+
+      clientSel.addEventListener('change', () => { populateDealsForClient(); renderPreview(); });
+      dealSel.addEventListener('change', renderPreview);
+      ['inv-tax-input', 'inv-date-input', 'biz-name', 'biz-contact', 'biz-tax-id', 'biz-footer-note'].forEach(id => {
+        document.getElementById(id).addEventListener('input', renderPreview);
+      });
+
+      document.getElementById('currency-select').addEventListener('change', (e) => {
+        if (!CURRENCIES[e.target.value]) return;
+        activeCurrency = e.target.value;
+        safeWriteCurrency(activeCurrency);
+        populateDealsForClient();
+        renderPreview();
+      });
+
+      document.getElementById('btn-copy-receipt').addEventListener('click', () => {
+        const selected = getSelectedDeals();
+        const subtotal = selected.reduce((s, d) => s + (Number(d.total) || 0), 0);
+        const paid = selected.reduce((s, d) => s + (Number(d.paid) || 0), 0);
+        const taxPct = Math.max(0, parseFloat(document.getElementById('inv-tax-input').value) || 0);
+        const grand = subtotal + subtotal * (taxPct / 100);
+        const bal = Math.max(0, grand - paid);
+        const text = [
+          `${document.getElementById('prev-doc-label').textContent} — ${document.getElementById('prev-doc-number').textContent}`,
+          `From: ${document.getElementById('prev-biz-name').textContent} (${document.getElementById('prev-biz-contact').textContent})`,
+          `To: ${clientSel.value}`,
+          `Date: ${document.getElementById('inv-date-input').value}`,
+          '',
+          'ITEMS:',
+          ...selected.map(d => `- ${d.title}: ${fmtCurrency(d.total)}`),
+          '',
+          `Total: ${fmtCurrency(grand)}`,
+          `Paid: ${fmtCurrency(paid)}`,
+          `Balance Due: ${fmtCurrency(bal)}`,
+          '',
+          document.getElementById('biz-footer-note').value
+        ].join('\n');
+        try { if (navigator.clipboard) navigator.clipboard.writeText(text); } catch (e) {}
+        const lbl = document.getElementById('copy-receipt-label');
+        lbl.textContent = 'Copied!';
+        setTimeout(() => { lbl.textContent = 'Copy Receipt'; }, 1800);
+      });
+
+      function buildDownloadPayload(fmt) {
+        const selected = getSelectedDeals();
+        const subtotal = selected.reduce((s, d) => s + (Number(d.total) || 0), 0);
+        const paid = selected.reduce((s, d) => s + (Number(d.paid) || 0), 0);
+        const taxPct = Math.max(0, parseFloat(document.getElementById('inv-tax-input').value) || 0);
+        const taxAmt = subtotal * (taxPct / 100);
+        const grand = subtotal + taxAmt;
+        const bal = Math.max(0, grand - paid);
+        const docLabel = document.getElementById('prev-doc-label').textContent;
+        const docNum = document.getElementById('prev-doc-number').textContent;
+        const bName = document.getElementById('prev-biz-name').textContent;
+        const bContact = document.getElementById('prev-biz-contact').textContent;
+        const issueDate = document.getElementById('inv-date-input').value;
+
+        if (fmt === 'json') {
+          return JSON.stringify({
+            documentType: docLabel,
+            documentNumber: docNum,
+            issuedDate: issueDate,
+            currency: activeCurrency,
+            from: { name: bName, contact: bContact, taxId: document.getElementById('biz-tax-id').value.trim() },
+            client: clientSel.value,
+            taxPercent: taxPct,
+            totals: { subtotal: fmtCurrency(subtotal), tax: fmtCurrency(taxAmt), total: fmtCurrency(grand), paid: fmtCurrency(paid), balanceDue: fmtCurrency(bal) },
+            deals: selected
+          }, null, 2);
+        }
+        if (fmt === 'csv') {
+          const header = ['DocNumber', 'Type', 'Date', 'Client', 'DealTitle', 'Currency', 'Total', 'Paid', 'BalanceDue'].join(',');
+          const rows = selected.map(d => [
+            docNum,
+            `"${docLabel}"`,
+            issueDate,
+            `"${(clientSel.value || '').replace(/"/g, '""')}"`,
+            `"${(d.title || '').replace(/"/g, '""')}"`,
+            activeCurrency,
+            d.total,
+            d.paid,
+            Math.max(0, (Number(d.total) || 0) - (Number(d.paid) || 0))
+          ].join(','));
+          return [header, ...rows].join('\n');
+        }
+        if (fmt === 'html') {
+          const itemsHtml = selected.map(d => `<tr><td>${escapeHtml(d.title)}</td><td style="text-align:right">${fmtCurrency(d.total)}</td></tr>`).join('');
+          return `<!DOCTYPE html><html><head><meta charset="UTF-8"><title>${docNum} — ${escapeHtml(clientSel.value)}</title></head><body style="font-family:sans-serif;max-width:680px;margin:40px auto;padding:24px;border:1px solid #ddd;border-radius:8px;"><h2>${escapeHtml(bName)} — ${escapeHtml(docLabel)}</h2><p><strong>${docNum}</strong> | Issued: ${issueDate}</p><p><strong>Bill To:</strong> ${escapeHtml(clientSel.value)}</p><table style="width:100%;border-collapse:collapse;margin:20px 0;"><thead><tr><th style="text-align:left;border-bottom:1px solid #ccc;padding:8px 0;">Description</th><th style="text-align:right;border-bottom:1px solid #ccc;padding:8px 0;">Amount</th></tr></thead><tbody>${itemsHtml}</tbody></table><p><strong>Total:</strong> ${fmtCurrency(grand)} | <strong>Paid:</strong> ${fmtCurrency(paid)} | <strong>Balance Due:</strong> ${fmtCurrency(bal)}</p><p style="color:#555;font-size:13px;">${escapeHtml(document.getElementById('biz-footer-note').value)}</p></body></html>`;
+        }
+        return [
+          `${docLabel} — ${docNum}`,
+          `From: ${bName} (${bContact})`,
+          `To: ${clientSel.value}`,
+          `Date: ${issueDate}`,
+          '',
+          ...selected.map(d => `- ${d.title}: ${fmtCurrency(d.total)}`),
+          '',
+          `Total: ${fmtCurrency(grand)} | Paid: ${fmtCurrency(paid)} | Balance Due: ${fmtCurrency(bal)}`,
+          document.getElementById('biz-footer-note').value
+        ].join('\n');
+      }
+
+      document.getElementById('btn-download-invoice').addEventListener('click', () => {
+        const fmt = document.getElementById('download-format-select').value;
+        const payload = buildDownloadPayload(fmt);
+        const wrap = document.getElementById('download-output-wrap');
+        document.getElementById('download-output-preview').value = payload;
+        wrap.classList.remove('hidden');
+        wrap.classList.add('flex');
+        try { if (navigator.clipboard) navigator.clipboard.writeText(payload); } catch (e) {}
+        document.getElementById('download-status-text').textContent = `Generated ${fmt.toUpperCase()} & copied to clipboard`;
+        const lbl = document.getElementById('download-btn-label');
+        lbl.textContent = 'Ready!';
+        setTimeout(() => { lbl.textContent = 'Download'; }, 1800);
+      });
+
+      document.getElementById('btn-hide-download-out').addEventListener('click', () => {
+        const wrap = document.getElementById('download-output-wrap');
+        wrap.classList.add('hidden');
+        wrap.classList.remove('flex');
+      });
+
+      populateClients();
+      try {
+        const preDealId = window.localStorage.getItem('mishraj_selected_invoice_deal_v1');
+        if (preDealId) {
+          const match = deals.find(d => d.id === preDealId);
+          if (match) {
+            clientSel.value = match.client;
+            populateDealsForClient();
+            dealSel.value = match.id;
+          } else {
+            populateDealsForClient();
+          }
+        } else {
+          populateDealsForClient();
+        }
+      } catch (e) {
+        populateDealsForClient();
+      }
+      renderPreview();
+    })();
+  </script>
+
+
+</body></html>

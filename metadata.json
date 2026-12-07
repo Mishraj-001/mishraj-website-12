@@ -1,0 +1,8 @@
+{
+  "name": "Mishraj Mannage",
+  "description": "Local-first client and accepted deal manager for tracking deals, payments, deliverables, exports, and invoices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
